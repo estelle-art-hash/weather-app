@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32×32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>WEATHER UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- HEADER -->
+      <header class="top-bar">
+        <img src="./assets/images/logo.svg" class="brand-logo" alt="logo" />
+        <button class="units-btn">
+          <img src="./assets/images/icon-units.svg" class="units-icon" /> Units
+          <img src="./assets/images/icon-dropdown.svg" class="dropdown-icon" />
+        </button>
+      </header>
+
+      <!-- TITLE -->
+      <h1 class="title">How's the sky looking today?</h1>
+
+      <!-- SEARCH BAR -->
+      <div class="search-wrapper">
+        <div class="search-box">
+          <img src="./assets/images/icon-search.svg" class="search-icon" />
+          <input type="text" placeholder="Search for a place..." />
+        </div>
+        <button class="search-btn">Search</button>
+      </div>
+
+      <!-- MAIN SECTION: Weather card + Hourly forecast -->
+      <div class="layout">
+        <div class="left-side">
+          <!-- WEATHER CARD -->
+          <div class="main-left">
+            <div class="temp-card">
+              <img src="./assets/images/bg-today-large.svg" class="temp-bg" />
+
+              <div class="temp-info">
+                <h2>Berlin, Germany</h2>
+                <p class="date">Tuesday, Aug 8, 2023</p>
+
+                <div class="temp-row">
+                  <img src="./assets/images/icon-sunny.webp" class="sun-icon" />
+                  <h2 class="degree">68°</h2>
+                </div>
+              </div>
+            </div>
+
+            <!-- STATS UNDER THE CARD -->
+            <div class="stats-grid">
+              <div class="stat-box">
+                <span>Feels Like</span><strong>64°</strong>
+              </div>
+              <div class="stat-box">
+                <span>Humidity</span><strong>46%</strong>
+              </div>
+              <div class="stat-box">
+                <span>Wind</span><strong>9 mph</strong>
+              </div>
+              <div class="stat-box">
+                <span>Precipitation</span><strong>0 in</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- DAILY FORECAST -->
+          <div class="daily-forecast">
+            <h3>Daily forecast</h3>
+
+            <div class="daily-list">
+              <div class="day-card">
+                <span>Tue</span>
+                <img src="./assets/images/icon-rain.webp" />
+                <div class="temps">
+                  <strong>68°</strong>
+                  <p>57°</p>
+                </div>
+              </div>
+
+              <div class="day-card">
+                <span>Wed</span>
+                <img src="./assets/images/icon-drizzle.webp" />
+                <div class="temps">
+                  <strong>70°</strong>
+                  <p>59°</p>
+                </div>
+              </div>
+
+              <div class="day-card">
+                <span>Thu</span>
+                <img src="./assets/images/icon-sunny.webp" />
+                <div class="temps">
+                  <strong>77°</strong>
+                  <p>57°</p>
+                </div>
+              </div>
+
+              <div class="day-card">
+                <span>Fri</span>
+                <img src="./assets/images/icon-partly-cloudy.webp" />
+                <div class="temps">
+                  <strong>77°</strong>
+                  <p>55°</p>
+                </div>
+              </div>
+
+              <div class="day-card">
+                <span>Sat</span>
+                <img src="./assets/images/icon-storm.webp" />
+                <div class="temps">
+                  <strong>70°</strong>
+                  <p>59°</p>
+                </div>
+              </div>
+
+              <div class="day-card">
+                <span>Sun</span>
+                <img src="./assets/images/icon-snow.webp" />
+                <div class="temps">
+                  <strong>77°</strong>
+                  <p>61°</p>
+                </div>
+              </div>
+
+              <div class="day-card">
+                <span>Mon</span>
+                <img src="./assets/images/icon-fog.webp" />
+                <div class="temps">
+                  <strong>75°</strong>
+                  <p>59°</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT SIDE -->
+          <div class="right-side">
+            <!-- HOURLY FORECAST ON THE RIGHT -->
+            <div class="hourly-box">
+              <div class="hourly-header">
+                <h3>Hourly forecast</h3>
+                <button class="day-btn">
+                  Tuesday <img src="./assets/images/icon-dropdown.svg" />
+                </button>
+              </div>
+
+              <div class="hourly-list">
+                <div class="hour-row">
+                  <div class="hour-left">
+                    <span>3 PM</span>
+                    <img src="./assets/images/icon-overcast.webp" />
+                  </div>
+                  <strong>68°</strong>
+                </div>
+
+                <div class="hour-row">
+                  <div class="hour-left">
+                    <span>4 PM</span>
+                    <img src="./assets/images/icon-partly-cloudy.webp" />
+                  </div>
+                  <strong>68°</strong>
+                </div>
+
+                <div class="hour-row">
+                  <div class="hour-left">
+                    <span>5 PM</span>
+                    <img src="./assets/images/icon-sunny.webp" />
+                  </div>
+                  <strong>68°</strong>
+                </div>
+
+                <div class="hour-row">
+                  <div class="hour-left">
+                    <span>6 PM</span>
+                    <img src="./assets/images/icon-overcast.webp" />
+                  </div>
+                  <strong>66°</strong>
+                </div>
+
+                <div class="hour-row">
+                  <div class="hour-left">
+                    <span>7 PM</span>
+                    <img src="./assets/images/icon-snow.webp" />
+                  </div>
+                  <strong>66°</strong>
+                </div>
+
+                <div class="hour-row">
+                  <div class="hour-left">
+                    <span>8 PM</span>
+                    <img src="./assets/images/icon-fog.webp" />
+                  </div>
+                  <strong>64°</strong>
+                </div>
+
+                <div class="hour-row">
+                  <div class="hour-left">
+                    <span>9 PM</span>
+                    <img src="./assets/images/icon-snow.webp" />
+                  </div>
+                  <strong>63°</strong>
+                </div>
+
+                <div class="hour-row">
+                  <div class="hour-left">
+                    <span>10 PM</span>
+                    <img src="./assets/images/icon-overcast.webp" />
+                  </div>
+                  <strong>63°</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
